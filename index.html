@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emúna de Fiesta | ¡Ven a celebrar con nosotros!</title>
+    <link rel="stylesheet" href="css/styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="mask-icon" href="img/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+</head>
+<body>
+    <header>
+        <nav class="barra-navegacion">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/LogoEmuna-beige.webp" alt="Isologo de Emúna">
+                </a>
+            </div>
+            <ul class="enlaces-navegacion" id="nav-enlaces">
+                <li><a href="index.html" class="texto-condensado-semi-negrita">Inicio</a></li>
+                <li><a href="#actividades" class="texto-condensado-semi-negrita">Actividades</a></li>
+                <li><a href="#menu-seccion" class="texto-condensado-semi-negrita">Menú</a></li>
+                <li><a href="mapa.html" class="texto-condensado-semi-negrita">Ubicación</a></li>
+                <li><a href="contacto.html" class="texto-condensado-semi-negrita">Contacto</a></li>
+            </ul>
+            <button class="boton-hamburguesa" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="contenido-hero">
+                <h1 class="texto-condensado-negrita">
+                    <img src="img/emuna-marca-1.webp" alt="Emúna de Fiesta">
+                </h1> 
+                <p class="texto-condensado-regular">Un día de conexión profunda, música, gastronomía y comunidad.</p>
+                <a href="https://wa.me/5491154711820" class="boton-cta texto-condensado-semi-negrita">
+                    <i class="fa fa-ticket" aria-hidden="true"></i>¡Quiero mi entrada!
+                </a>
+            </div>
+        </section>
+        
+        <section class="seccion-info-contador">
+            <div class="contenedor-info-contador">
+                
+                <div class="columna-evento-info">
+                    <h2 class="texto-condensado-negrita">EMÚNA FEST</h2>
+                    <p class="texto-condensado-medio evento-info-direccion">Av. Cramer 3302, CABA</p>
+                    <p class="texto-condensado-negrita evento-info-fecha">MIÉRCOLES 23 OCTUBRE 2025</p>
+                    <p class="texto-condensado-regular evento-info-horario">Horario: 10:00 AM a 8:00 PM</p>
+                    
+                    <a href="https://wa.me/5491154711820" class="boton-cta texto-condensado-semi-negrita">
+                        ENTRADAS
+                    </a>
+                </div>
+                
+                <div class="columna-contador">
+                    <h3 class="texto-condensado-negrita">
+                        <i class="fas fa-clock reloj-contador"></i>
+                        <span class="texto-destacado-contador">Ya solo faltan...</span>
+                    </h3>
+                    <div class="contenedor-temporizador" id="countdown">
+                        <div class="unidad-tiempo">
+                            <span class="valor-tiempo" id="dias">00</span>
+                            <span class="etiqueta-tiempo">Días</span>
+                        </div>
+                        <div class="unidad-tiempo">
+                            <span class="valor-tiempo" id="horas">00</span>
+                            <span class="etiqueta-tiempo">Horas</span>
+                        </div>
+                        <div class="unidad-tiempo">
+                            <span class="valor-tiempo" id="minutos">00</span>
+                            <span class="etiqueta-tiempo">Minutos</span>
+                        </div>
+                        <div class="unidad-tiempo">
+                            <span class="valor-tiempo" id="segundos">00</span>
+                            <span class="etiqueta-tiempo">Segundos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="actividades">
+            <h2 class="texto-condensado-negrita">Actividades Destacadas</h2>
+            <div class="contenedor-actividades">
+                
+                <div class="tarjeta-actividad">
+                    <div class="imagen-actividad img-1"></div>
+                    <div class="contenido-actividad">
+                        <h3 class="texto-condensado-semi-negrita"><i class="fas fa-mug-hot"></i>Brew Bar a cielo abierto</h3>
+                        <p class="texto-condensado-regular">Un espacio especial donde los baristas prepararán diferentes cafés con métodos de filtrado</p>
+                        <p class="horario-actividad">14:00 - 15:30 hs</p>
+                    </div>
+                </div>
+
+                <div class="tarjeta-actividad">
+                    <div class="imagen-actividad img-3"></div>
+                    <div class="contenido-actividad">
+                        <h3 class="texto-condensado-semi-negrita"><i class="fas fa-music"></i>DJ Set en la vereda</h3>
+                        <p class="texto-condensado-regular">Música en vivo con un DJ local para crear un ambiente relajado y festivo.</p>
+                        <p class="horario-actividad">14:00 - 18:30 hs</p>
+                    </div>
+                </div>
+                
+                <div class="tarjeta-actividad">
+                    <div class="imagen-actividad img-2"></div>
+                    <div class="contenido-actividad">
+                        <h3 class="texto-condensado-semi-negrita"><i class="fas fa-cookie-bite"></i>Degustación de pastelería</h3>
+                        <p class="texto-condensado-regular">Muestras de las especialidades dulces de Emúna, para que pruebes y te enamores de los sabores.</p>
+                        <p class="horario-actividad">Todo el día</p>
+                    </div>
+                </div>
+                
+                <div class="tarjeta-actividad">
+                    <div class="imagen-actividad img-4"></div>
+                    <div class="contenido-actividad">
+                        <h3 class="texto-condensado-semi-negrita"><i class="fas fa-cocktail"></i>Barra de Tragos de Autor</h3>
+                        <p class="texto-condensado-regular">Un espacio con cócteles a base de café y pastelería, como el Espresso Martini.</p>
+                        <p class="horario-actividad">10:00 - 18:00 hs</p>
+                    </div>
+                </div>
+
+                <div class="tarjeta-actividad">
+                    <div class="imagen-actividad img-5"></div>
+                    <div class="contenido-actividad">
+                        <h3 class="texto-condensado-semi-negrita"><i class="fas fa-gifts"></i> Rincón de regalos</h3>
+                        <p class="texto-condensado-regular">Pop-up con merchandising de la marca y gift cards para que te lleves un pedacito de Emúna a casa.</p>
+                        <p class="horario-actividad">Todo el día</p>
+                    </div>
+                </div>
+
+                <div class="tarjeta-actividad">
+                    <div class="imagen-actividad img-6"></div>
+                    <div class="contenido-actividad">
+                        <h3 class="texto-condensado-semi-negrita"><i class="fas fa-store"></i>Clase de Latte Art</h3>
+                        <p class="texto-condensado-regular">Una actividad práctica e interactiva para que aprendas a hacer tus propios diseños en el café.</p>
+                        <p class="horario-actividad">16:00 - 18:00 hs</p>
+                    </div>
+                </div>
+            </div>
+            <div class="texto-centrado">
+                <a href="contacto.html" class="boton-secundario texto-condensado-semi-negrita">Ver Programa Completo</a>
+            </div>
+        </section>
+        
+        <section id="menu-seccion" class="seccion-menu">
+            <h2 class="texto-condensado-negrita">Conoce Nuestro Menú</h2>
+            <div class="contenedor-menu">
+                <div class="imagen-menu">
+                    <img src="img/menu.webp" alt="Menu Emúna Fest |  Carta"> 
+                </div>
+                <div class="detalle-menu">
+                    <h3 class="texto-condensado-semi-negrita">Una explosión de sabores</h3>
+                    <p class="texto-condensado-regular">En Emúna Café & Pastelería, celebramos los sabores con un generoso menú de cafetería, pastelería y opciones para el brunch.</p>
+                    
+                    <ul class="lista-menu texto-condensado-medio">
+                        <li>Nuestra carta incluye desde un Espresso tradicional hasta un Capuchino Emúna con chocolate fundido y crema batida.</li>
+                        <li>Además ofrecemos Limonadas Naturales y Tostados/Sandwiches en ciabatta, panini, bagels y chipa.</li>
+                        <li>¡Y no te pierdas nuestros Especiales como la Torta Lilo o la Torta Ernesto!</li>
+                    </ul>
+                    <p class="texto-condensado-regular">Encontrá todos los precios y variedades en el PDF de la carta.</p>
+                    
+                    <a href="docs/carta_menu.pdf" download class="boton-cta texto-condensado-semi-negrita">
+                        <i class="fas fa-cloud-download-alt"></i> Descargar Carta PDF
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="seguinos" class="seccion-seguinos">
+            <h2 class="texto-condensado-negrita">¡Seguinos en Redes!</h2>
+            <p class="texto-condensado-regular">No te pierdas las novedades, el detrás de escena y sorteos exclusivos.</p>
+            <div class="contenedor-redes-central">
+                <a href="#" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="contenido-pie">
+            <div class="seccion-pie">
+                <h4 class="texto-condensado-semi-negrita">Contacto</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Cramer 3302, CABA</p>
+                <p><i class="fas fa-envelope"></i> info@emunacafear.com</p>
+                <p><i class="fas fa-phone-alt"></i> +54 9 11 5471-1820</p>
+            </div>
+            <div class="seccion-pie">
+                <h4 class="texto-condensado-semi-negrita">Enlaces Rápidos</h4>
+                <ul class="enlaces-pie">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="mapa.html">Ubicación</a></li>
+                    <li><a href="contacto.html">Contacto y FAQ</a></li>
+                </ul>
+            </div>
+            <div class="seccion-pie">
+                <h4 class="texto-condensado-semi-negrita">Redes Sociales</h4>
+                <div class="social-pie">
+                    <a href="#" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="pie-inferior">
+            <p>© 2025 Emúna de Fiesta. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
